@@ -1,7 +1,7 @@
 {
   "ultima_execucao": "2026-12-03",
   "total_emendas": 2255,
-  "total_atualizadas_hoje": 10,
+  "total_atualizadas_hoje": 0,
   "emendas": [
     {
       "codigo_alepe": "1",
@@ -3738,8 +3738,8 @@
       "status_calculado": "Paga",
       "id_registro": "354_Transferência Especial (PIX)_Sao Jose Da Coroa Grande",
       "data_modificacao": "2026-12-03",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "355",
@@ -8316,8 +8316,8 @@
       "status_calculado": "Paga",
       "id_registro": "146_Execução Direta_Recife",
       "data_modificacao": "2026-12-03",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "148",
@@ -8757,8 +8757,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "30135_Execução Direta_Recife",
       "data_modificacao": "2026-12-03",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30144",
@@ -10227,8 +10227,8 @@
       "status_calculado": "Paga",
       "id_registro": "6_Execução Direta_Recife",
       "data_modificacao": "2026-12-03",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "60",
@@ -10647,8 +10647,8 @@
       "status_calculado": "Paga",
       "id_registro": "70135_Execução Direta_Recife",
       "data_modificacao": "2026-12-03",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "706",
@@ -10899,8 +10899,8 @@
       "status_calculado": "Paga",
       "id_registro": "8_Execução Direta_Recife",
       "data_modificacao": "2026-12-03",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "800",
@@ -18081,8 +18081,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "1390_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-03",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1391",
@@ -28119,8 +28119,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "30389_Convênio/Parceria (GTV)_Olinda",
       "data_modificacao": "2026-12-03",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30390",
@@ -34734,8 +34734,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50178_Convênio/Parceria (GTV)_Olinda",
       "data_modificacao": "2026-12-03",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Nova emenda registrada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50179",
@@ -34776,8 +34776,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50180_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-03",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Nova emenda registrada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50181",
