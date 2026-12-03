@@ -1,7 +1,7 @@
 {
-  "ultima_execucao": "2026-12-02",
-  "total_emendas": 2253,
-  "total_atualizadas_hoje": 22,
+  "ultima_execucao": "2026-12-03",
+  "total_emendas": 2255,
+  "total_atualizadas_hoje": 10,
   "emendas": [
     {
       "codigo_alepe": "1",
@@ -3734,10 +3734,10 @@
       "qtd_empenhos": 2,
       "valor_empenhado": 400000.0,
       "valor_liquidado": 400000.0,
-      "valor_pago": 200000.0,
+      "valor_pago": 400000.0,
       "status_calculado": "Paga",
       "id_registro": "354_Transferência Especial (PIX)_Sao Jose Da Coroa Grande",
-      "data_modificacao": "2026-12-02",
+      "data_modificacao": "2026-12-03",
       "teve_modificacao_hoje": true,
       "detalhe_mudanca": "Novo status: Paga"
     },
@@ -7510,7 +7510,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE004186, 2026NE004175",
+      "numero_empenho": "2026NE004175, 2026NE004186",
       "qtd_empenhos": 2,
       "valor_empenhado": 400000.0,
       "valor_liquidado": 400000.0,
@@ -7573,7 +7573,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE000537, 2026NE000651, 2026NE000335",
+      "numero_empenho": "2026NE000651, 2026NE000537, 2026NE000335",
       "qtd_empenhos": 3,
       "valor_empenhado": 141703.0,
       "valor_liquidado": 141703.0,
@@ -8266,7 +8266,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "PARCIALMENTE EXECUTADA",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE000522, 2026NE000495, 2026NE000277",
+      "numero_empenho": "2026NE000277, 2026NE000495, 2026NE000522",
       "qtd_empenhos": 3,
       "valor_empenhado": 199577.0,
       "valor_liquidado": 198394.99,
@@ -8308,16 +8308,16 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE001165, 2026NE001816",
+      "numero_empenho": "2026NE001816, 2026NE001165",
       "qtd_empenhos": 2,
       "valor_empenhado": 197988.26,
       "valor_liquidado": 197988.26,
-      "valor_pago": 0.0,
-      "status_calculado": "Liquidada (Aguardando Pagamento)",
+      "valor_pago": 197988.26,
+      "status_calculado": "Paga",
       "id_registro": "146_Execução Direta_Recife",
-      "data_modificacao": "2026-11-27",
-      "teve_modificacao_hoje": false,
-      "detalhe_mudanca": ""
+      "data_modificacao": "2026-12-03",
+      "teve_modificacao_hoje": true,
+      "detalhe_mudanca": "Novo status: Paga"
     },
     {
       "codigo_alepe": "148",
@@ -8329,7 +8329,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "PARCIALMENTE EXECUTADA",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE001166, 2026NE001068, 2026NE001070, 2026NE001067",
+      "numero_empenho": "2026NE001166, 2026NE001067, 2026NE001068, 2026NE001070",
       "qtd_empenhos": 4,
       "valor_empenhado": 299599.58,
       "valor_liquidado": 299599.48,
@@ -8379,8 +8379,8 @@
       "status_calculado": "Paga",
       "id_registro": "166_Execução Direta_Garanhuns",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "17",
@@ -8539,7 +8539,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE003432, 2026NE003431, 2026NE003430, 2026NE003433, 2026NE003375",
+      "numero_empenho": "2026NE003375, 2026NE003432, 2026NE003430, 2026NE003431, 2026NE003433",
       "qtd_empenhos": 5,
       "valor_empenhado": 141816.98,
       "valor_liquidado": 0.0,
@@ -8644,7 +8644,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "PARCIALMENTE EXECUTADA",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE002206, 2026NE002207",
+      "numero_empenho": "2026NE002207, 2026NE002206",
       "qtd_empenhos": 2,
       "valor_empenhado": 1068102.66,
       "valor_liquidado": 1068102.66,
@@ -8749,16 +8749,16 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE003078, 2026NE003280, 2026NE003427, 2026NE003429, 2026NE003428, 2026NE003652, 2026NE003079",
-      "qtd_empenhos": 7,
-      "valor_empenhado": 107651.17,
+      "numero_empenho": "2026NE003427, 2026NE003652, 2026NE003429, 2026NE003078, 2026NE003675, 2026NE003079, 2026NE003428, 2026NE003280",
+      "qtd_empenhos": 8,
+      "valor_empenhado": 110354.17,
       "valor_liquidado": 0.0,
       "valor_pago": 0.0,
       "status_calculado": "Empenhada",
       "id_registro": "30135_Execução Direta_Recife",
-      "data_modificacao": "2026-11-30",
-      "teve_modificacao_hoje": false,
-      "detalhe_mudanca": ""
+      "data_modificacao": "2026-12-03",
+      "teve_modificacao_hoje": true,
+      "detalhe_mudanca": "Novo status: Empenhada"
     },
     {
       "codigo_alepe": "30144",
@@ -8799,8 +8799,8 @@
       "status_calculado": "Paga",
       "id_registro": "30166_Execução Direta_Garanhuns",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30167",
@@ -9127,7 +9127,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "PARCIALMENTE EXECUTADA",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE002101, 2026NE002003, 2026NE002002, 2026NE002004",
+      "numero_empenho": "2026NE002003, 2026NE002101, 2026NE002002, 2026NE002004",
       "qtd_empenhos": 4,
       "valor_empenhado": 145538.2,
       "valor_liquidado": 145538.2,
@@ -9526,7 +9526,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "PARCIALMENTE EXECUTADA",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE001355, 2026NE001172",
+      "numero_empenho": "2026NE001172, 2026NE001355",
       "qtd_empenhos": 2,
       "valor_empenhado": 303000.0,
       "valor_liquidado": 303000.0,
@@ -9568,7 +9568,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE003722, 2026NE004906",
+      "numero_empenho": "2026NE004906, 2026NE003722",
       "qtd_empenhos": 2,
       "valor_empenhado": 91843.32,
       "valor_liquidado": 91843.32,
@@ -9610,7 +9610,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "PARCIALMENTE EXECUTADA",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE001165, 2026NE001169",
+      "numero_empenho": "2026NE001169, 2026NE001165",
       "qtd_empenhos": 2,
       "valor_empenhado": 299214.31,
       "valor_liquidado": 299214.31,
@@ -9757,7 +9757,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE003592, 2026NE003594, 2026NE003593",
+      "numero_empenho": "2026NE003593, 2026NE003594, 2026NE003592",
       "qtd_empenhos": 3,
       "valor_empenhado": 281194.81,
       "valor_liquidado": 23497.98,
@@ -10030,7 +10030,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE000533, 2026NE000652, 2026NE000233",
+      "numero_empenho": "2026NE000652, 2026NE000233, 2026NE000533",
       "qtd_empenhos": 3,
       "valor_empenhado": 118697.0,
       "valor_liquidado": 118697.0,
@@ -10093,7 +10093,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "PARCIALMENTE EXECUTADA",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE001382, 2026NE001384, 2026NE001815, 2026NE001383",
+      "numero_empenho": "2026NE001382, 2026NE001815, 2026NE001384, 2026NE001383",
       "qtd_empenhos": 4,
       "valor_empenhado": 148244.0,
       "valor_liquidado": 148244.0,
@@ -10114,7 +10114,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "PARCIALMENTE EXECUTADA",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE002177, 2026NE002178, 2026NE002179, 2026NE002180",
+      "numero_empenho": "2026NE002178, 2026NE002180, 2026NE002179, 2026NE002177",
       "qtd_empenhos": 4,
       "valor_empenhado": 149758.5,
       "valor_liquidado": 136486.5,
@@ -10223,12 +10223,12 @@
       "qtd_empenhos": 1,
       "valor_empenhado": 146887.17,
       "valor_liquidado": 146887.17,
-      "valor_pago": 0.0,
-      "status_calculado": "Liquidada (Aguardando Pagamento)",
+      "valor_pago": 146887.17,
+      "status_calculado": "Paga",
       "id_registro": "6_Execução Direta_Recife",
-      "data_modificacao": "2026-11-27",
-      "teve_modificacao_hoje": false,
-      "detalhe_mudanca": ""
+      "data_modificacao": "2026-12-03",
+      "teve_modificacao_hoje": true,
+      "detalhe_mudanca": "Novo status: Paga"
     },
     {
       "codigo_alepe": "60",
@@ -10471,7 +10471,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "PARCIALMENTE EXECUTADA",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE002204, 2026NE002205, 2026NE002203, 2026NE002676",
+      "numero_empenho": "2026NE002676, 2026NE002205, 2026NE002203, 2026NE002204",
       "qtd_empenhos": 4,
       "valor_empenhado": 1933230.37,
       "valor_liquidado": 1933230.37,
@@ -10639,16 +10639,16 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE000336, 2026NE000307, 2026NE000295, 2026NE000337, 2026NE000301, 2026NE000300, 2026NE000357, 2026NE000335, 2026NE000296, 2026NE000306, 2026NE000304, 2026NE000305",
+      "numero_empenho": "2026NE000305, 2026NE000301, 2026NE000335, 2026NE000307, 2026NE000306, 2026NE000300, 2026NE000357, 2026NE000296, 2026NE000337, 2026NE000295, 2026NE000304, 2026NE000336",
       "qtd_empenhos": 12,
       "valor_empenhado": 99750.86,
-      "valor_liquidado": 2104.9,
+      "valor_liquidado": 22431.3,
       "valor_pago": 2104.9,
       "status_calculado": "Paga",
       "id_registro": "70135_Execução Direta_Recife",
-      "data_modificacao": "2026-11-27",
-      "teve_modificacao_hoje": false,
-      "detalhe_mudanca": ""
+      "data_modificacao": "2026-12-03",
+      "teve_modificacao_hoje": true,
+      "detalhe_mudanca": "Novo status: Paga"
     },
     {
       "codigo_alepe": "706",
@@ -10681,7 +10681,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "PARCIALMENTE EXECUTADA",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE000652, 2026NE000649, 2026NE000662, 2026NE001185, 2026NE001223, 2026NE001446, 2026NE000601, 2026NE001445, 2026NE001591, 2026NE001292, 2026NE000602, 2026NE000671, 2026NE000815, 2026NE000954, 2026NE001060, 2026NE000581",
+      "numero_empenho": "2026NE001060, 2026NE000954, 2026NE000662, 2026NE000815, 2026NE000581, 2026NE001223, 2026NE000601, 2026NE001445, 2026NE001292, 2026NE001591, 2026NE001185, 2026NE000652, 2026NE001446, 2026NE000602, 2026NE000649, 2026NE000671",
       "qtd_empenhos": 16,
       "valor_empenhado": 147320.39,
       "valor_liquidado": 58934.5,
@@ -10828,7 +10828,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "PARCIALMENTE EXECUTADA",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE001001, 2026NE001587, 2026NE001385, 2026NE001372, 2026NE001609, 2026NE001040, 2026NE001020, 2026NE001521, 2026NE001021",
+      "numero_empenho": "2026NE001521, 2026NE001020, 2026NE001001, 2026NE001385, 2026NE001021, 2026NE001040, 2026NE001372, 2026NE001609, 2026NE001587",
       "qtd_empenhos": 9,
       "valor_empenhado": 199975.45,
       "valor_liquidado": 154690.7,
@@ -10836,8 +10836,8 @@
       "status_calculado": "Paga",
       "id_registro": "787_Execução Direta_Recife",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "790",
@@ -10891,16 +10891,16 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE001166, 2026NE001815",
+      "numero_empenho": "2026NE001815, 2026NE001166",
       "qtd_empenhos": 2,
       "valor_empenhado": 496669.65,
       "valor_liquidado": 496669.65,
-      "valor_pago": 0.0,
-      "status_calculado": "Liquidada (Aguardando Pagamento)",
+      "valor_pago": 496669.65,
+      "status_calculado": "Paga",
       "id_registro": "8_Execução Direta_Recife",
-      "data_modificacao": "2026-11-27",
-      "teve_modificacao_hoje": false,
-      "detalhe_mudanca": ""
+      "data_modificacao": "2026-12-03",
+      "teve_modificacao_hoje": true,
+      "detalhe_mudanca": "Novo status: Paga"
     },
     {
       "codigo_alepe": "800",
@@ -11059,7 +11059,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE001627, 2026NE001000",
+      "numero_empenho": "2026NE001000, 2026NE001627",
       "qtd_empenhos": 2,
       "valor_empenhado": 149860.0,
       "valor_liquidado": 115140.0,
@@ -11164,7 +11164,7 @@
       "modalidade": "Execução Direta",
       "status_resolucao_tce": "PARCIALMENTE EXECUTADA",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE000527, 2026NE000517, 2026NE000447",
+      "numero_empenho": "2026NE000517, 2026NE000527, 2026NE000447",
       "qtd_empenhos": 3,
       "valor_empenhado": 147933.8,
       "valor_liquidado": 108573.8,
@@ -12760,7 +12760,7 @@
       "modalidade": "Convênio/Parceria (GTV)",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE000153, 2026NE000156",
+      "numero_empenho": "2026NE000156, 2026NE000153",
       "qtd_empenhos": 2,
       "valor_empenhado": 149120.27,
       "valor_liquidado": 149120.27,
@@ -14175,8 +14175,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "118_Convênio/Parceria (GTV)_Jaqueira",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1181",
@@ -15582,8 +15582,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "126_Convênio/Parceria (GTV)_Agua Preta",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1260",
@@ -18073,16 +18073,16 @@
       "modalidade": "Convênio/Parceria (GTV)",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "",
-      "qtd_empenhos": 0,
-      "valor_empenhado": 0.0,
+      "numero_empenho": "2026NE000423",
+      "qtd_empenhos": 1,
+      "valor_empenhado": 399999.5,
       "valor_liquidado": 0.0,
       "valor_pago": 0.0,
-      "status_calculado": "Indicada (Sem Execução)",
+      "status_calculado": "Empenhada",
       "id_registro": "1390_Convênio/Parceria (GTV)_Recife",
-      "data_modificacao": "2026-11-18",
-      "teve_modificacao_hoje": false,
-      "detalhe_mudanca": ""
+      "data_modificacao": "2026-12-03",
+      "teve_modificacao_hoje": true,
+      "detalhe_mudanca": "Novo status: Empenhada"
     },
     {
       "codigo_alepe": "1391",
@@ -18270,8 +18270,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "14_Convênio/Parceria (GTV)_Taquaritinga Do Norte",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "140",
@@ -22134,8 +22134,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30023_Convênio/Parceria (GTV)_Maraial",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30024",
@@ -23058,8 +23058,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30091_Convênio/Parceria (GTV)_Vicencia",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30092",
@@ -25683,8 +25683,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "30235_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30236",
@@ -27930,8 +27930,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30374_Convênio/Parceria (GTV)_Trindade",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30376",
@@ -28111,16 +28111,16 @@
       "modalidade": "Convênio/Parceria (GTV)",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "",
-      "qtd_empenhos": 0,
-      "valor_empenhado": 0.0,
+      "numero_empenho": "2026NE001554",
+      "qtd_empenhos": 1,
+      "valor_empenhado": 99966.0,
       "valor_liquidado": 0.0,
       "valor_pago": 0.0,
-      "status_calculado": "Indicada (Sem Execução)",
+      "status_calculado": "Empenhada",
       "id_registro": "30389_Convênio/Parceria (GTV)_Olinda",
-      "data_modificacao": "2026-11-18",
-      "teve_modificacao_hoje": false,
-      "detalhe_mudanca": ""
+      "data_modificacao": "2026-12-03",
+      "teve_modificacao_hoje": true,
+      "detalhe_mudanca": "Novo status: Empenhada"
     },
     {
       "codigo_alepe": "30390",
@@ -28518,8 +28518,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "307_Convênio/Parceria (GTV)_Taquaritinga Do Norte",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "308",
@@ -31038,8 +31038,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "447_Convênio/Parceria (GTV)_Itambe",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "448",
@@ -33432,8 +33432,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50106_Convênio/Parceria (GTV)_Taquaritinga Do Norte",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50107",
@@ -34243,7 +34243,7 @@
       "modalidade": "Convênio/Parceria (GTV)",
       "status_resolucao_tce": "IMPEDIMENTO TÉCNICO",
       "condicao_saneamento_impedimento_tecnico": "PARLAMENTAR REALIZAR REMANEJAMENTO DA EMENDA ATRAVÉS DOS CICLOS DE REMANEJAMENTO",
-      "numero_empenho": "2026NE016960, 2026NE016923",
+      "numero_empenho": "2026NE016923, 2026NE016960",
       "qtd_empenhos": 2,
       "valor_empenhado": 200000.0,
       "valor_liquidado": 200000.0,
@@ -34251,8 +34251,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50152_Convênio/Parceria (GTV)_Dormentes",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50153",
@@ -34356,8 +34356,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50158_Convênio/Parceria (GTV)_Surubim",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50159",
@@ -34684,7 +34684,7 @@
       "modalidade": "Convênio/Parceria (GTV)",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE001197, 2026NE001061",
+      "numero_empenho": "2026NE001061, 2026NE001197",
       "qtd_empenhos": 2,
       "valor_empenhado": 220000.0,
       "valor_liquidado": 0.0,
@@ -34717,6 +34717,27 @@
       "detalhe_mudanca": ""
     },
     {
+      "codigo_alepe": "50178",
+      "autor": "RENATO ANTUNES",
+      "municipio": "Olinda",
+      "beneficiario": "ENTIDADE",
+      "tematica": "DIREITOS DA CIDADANIA",
+      "objeto": "Destina-se à realização do projeto de prevenção às drogas para crianças e adolescentes e situação de vulnerabilidade social, por meio do Instituto Sandra Moraes CNPJ: n° 14.879.742/0001-43 o projeto contempla a execução de cursos de informática, acolhimento e atividades ludicas, criando oportunidades de aprendizado que vão muito além do uso da tecnologia.",
+      "modalidade": "Convênio/Parceria (GTV)",
+      "status_resolucao_tce": "EM ANÁLISE",
+      "condicao_saneamento_impedimento_tecnico": "",
+      "numero_empenho": "2026NE001553",
+      "qtd_empenhos": 1,
+      "valor_empenhado": 400000.0,
+      "valor_liquidado": 0.0,
+      "valor_pago": 0.0,
+      "status_calculado": "Empenhada",
+      "id_registro": "50178_Convênio/Parceria (GTV)_Olinda",
+      "data_modificacao": "2026-12-03",
+      "teve_modificacao_hoje": true,
+      "detalhe_mudanca": "Nova emenda registrada"
+    },
+    {
       "codigo_alepe": "50179",
       "autor": "RENATO ANTUNES",
       "municipio": "Recife",
@@ -34736,6 +34757,27 @@
       "data_modificacao": "2026-11-18",
       "teve_modificacao_hoje": false,
       "detalhe_mudanca": ""
+    },
+    {
+      "codigo_alepe": "50180",
+      "autor": "RENATO ANTUNES",
+      "municipio": "Recife",
+      "beneficiario": "ENTIDADE",
+      "tematica": "DIREITOS DA CIDADANIA",
+      "objeto": "Promover ações integradas de esporte comunitário, convivência social e prevenção ao uso de drogas nas comunidades, por meio dos projetos X1 pela Vida e Corrida das Praças, com atividades esportivas, ações educativas voltadas à juventude, visando à redução de vulnerabilidades, fortalecimento da cultura de paz e ampliação de oportunidades de participação social, atraves do Instituto Guia Social-IGS, inscrito no cnpj: 08.888.682/0001-22.",
+      "modalidade": "Convênio/Parceria (GTV)",
+      "status_resolucao_tce": "EM ANÁLISE",
+      "condicao_saneamento_impedimento_tecnico": "",
+      "numero_empenho": "2026NE001552",
+      "qtd_empenhos": 1,
+      "valor_empenhado": 200000.0,
+      "valor_liquidado": 0.0,
+      "valor_pago": 0.0,
+      "status_calculado": "Empenhada",
+      "id_registro": "50180_Convênio/Parceria (GTV)_Recife",
+      "data_modificacao": "2026-12-03",
+      "teve_modificacao_hoje": true,
+      "detalhe_mudanca": "Nova emenda registrada"
     },
     {
       "codigo_alepe": "50181",
@@ -37569,8 +37611,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "56_Convênio/Parceria (GTV)_Agrestina",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "560",
@@ -40194,8 +40236,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70005_Convênio/Parceria (GTV)_Iguaraci",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70006",
@@ -41076,8 +41118,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "70053_Convênio/Parceria (GTV)_Nazare Da Mata",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70054",
@@ -41412,8 +41454,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70080_Convênio/Parceria (GTV)_Santa Cruz Da Baixa Verde",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70082",
@@ -42441,8 +42483,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70137_Convênio/Parceria (GTV)_Floresta",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70138",
@@ -44142,8 +44184,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "807_Convênio/Parceria (GTV)_Olinda",
       "data_modificacao": "2026-12-02",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "808",
@@ -46003,7 +46045,7 @@
       "modalidade": "Convênio/Parceria (GTV)",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE000183, 2026NE000181, 2026NE000182",
+      "numero_empenho": "2026NE000181, 2026NE000183, 2026NE000182",
       "qtd_empenhos": 3,
       "valor_empenhado": 100000.0,
       "valor_liquidado": 100000.0,
