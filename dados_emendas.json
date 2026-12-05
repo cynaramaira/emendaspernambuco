@@ -1,7 +1,7 @@
 {
-  "ultima_execucao": "2026-12-04",
+  "ultima_execucao": "2026-12-05",
   "total_emendas": 2255,
-  "total_atualizadas_hoje": 3,
+  "total_atualizadas_hoje": 0,
   "emendas": [
     {
       "codigo_alepe": "1",
@@ -4641,8 +4641,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50126_Transferência Especial (PIX)_Trindade",
       "data_modificacao": "2026-12-04",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50133",
@@ -11487,8 +11487,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "1009_Convênio/Parceria (GTV)_Jaboatao Dos Guararapes",
       "data_modificacao": "2026-12-04",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "101",
@@ -37485,8 +37485,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "554_Convênio/Parceria (GTV)_Condado",
       "data_modificacao": "2026-12-04",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "555",
