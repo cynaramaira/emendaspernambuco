@@ -1,7 +1,7 @@
 {
   "ultima_execucao": "2026-12-07",
   "total_emendas": 2255,
-  "total_atualizadas_hoje": 34,
+  "total_atualizadas_hoje": 0,
   "emendas": [
     {
       "codigo_alepe": "1",
@@ -2625,8 +2625,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30121_Transferência Especial (PIX)_Afogados Da Ingazeira",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30122",
@@ -2898,8 +2898,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30308_Transferência Especial (PIX)_Macaparana",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30312",
@@ -3255,8 +3255,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30368_Transferência Especial (PIX)_Granito",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30373",
@@ -3969,8 +3969,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "487_Transferência Especial (PIX)_Macaparana",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "488",
@@ -8295,8 +8295,8 @@
       "status_calculado": "Paga",
       "id_registro": "144_Execução Direta_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "146",
@@ -8337,8 +8337,8 @@
       "status_calculado": "Paga",
       "id_registro": "148_Execução Direta_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "16",
@@ -9072,8 +9072,8 @@
       "status_calculado": "Paga",
       "id_registro": "335_Execução Direta_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "337",
@@ -9366,8 +9366,8 @@
       "status_calculado": "Paga",
       "id_registro": "398_Execução Direta_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "403",
@@ -9618,8 +9618,8 @@
       "status_calculado": "Paga",
       "id_registro": "50036_Execução Direta_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50046",
@@ -9933,8 +9933,8 @@
       "status_calculado": "Paga",
       "id_registro": "50186_Execução Direta_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50187",
@@ -10626,8 +10626,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "70123_Execução Direta_Serra Talhada",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70135",
@@ -10836,8 +10836,8 @@
       "status_calculado": "Paga",
       "id_registro": "787_Execução Direta_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "790",
@@ -14574,8 +14574,8 @@
       "status_calculado": "Paga",
       "id_registro": "1202_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1203",
@@ -15036,8 +15036,8 @@
       "status_calculado": "Paga",
       "id_registro": "123_Convênio/Parceria (GTV)_Escada",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1232",
@@ -16107,8 +16107,8 @@
       "status_calculado": "Paga",
       "id_registro": "129_Convênio/Parceria (GTV)_Vitoria De Santo Antao",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1290",
@@ -17892,8 +17892,8 @@
       "status_calculado": "Paga",
       "id_registro": "1381_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1382",
@@ -17913,8 +17913,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "1382_Convênio/Parceria (GTV)_Olinda",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1383",
@@ -17934,8 +17934,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "1383_Convênio/Parceria (GTV)_Jaboatao Dos Guararapes",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1384",
@@ -21567,8 +21567,8 @@
       "status_calculado": "Paga",
       "id_registro": "294_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "295",
@@ -23163,8 +23163,8 @@
       "status_calculado": "Paga",
       "id_registro": "30097_Convênio/Parceria (GTV)_Olinda",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30098",
@@ -29001,8 +29001,8 @@
       "status_calculado": "Paga",
       "id_registro": "336_Convênio/Parceria (GTV)_Jaboatao Dos Guararapes",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "338",
@@ -30660,8 +30660,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "428_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "429",
@@ -31017,8 +31017,8 @@
       "status_calculado": "Paga",
       "id_registro": "446_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "447",
@@ -32256,8 +32256,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50022_Convênio/Parceria (GTV)_Quipapa",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50023",
@@ -32319,8 +32319,8 @@
       "status_calculado": "Paga",
       "id_registro": "50025_Convênio/Parceria (GTV)_Camocim De Sao Felix",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50026",
@@ -34734,8 +34734,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50178_Convênio/Parceria (GTV)_Olinda",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50179",
@@ -35175,8 +35175,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50203_Convênio/Parceria (GTV)_Caruaru",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50204",
@@ -36498,8 +36498,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50280_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50281",
@@ -40257,8 +40257,8 @@
       "status_calculado": "Paga",
       "id_registro": "70006_Convênio/Parceria (GTV)_Sao Jose Do Belmonte",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70007",
@@ -40782,8 +40782,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "70034_Convênio/Parceria (GTV)_Moreno",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70035",
@@ -43302,8 +43302,8 @@
       "status_calculado": "Paga",
       "id_registro": "741_Convênio/Parceria (GTV)_Sao Jose Da Coroa Grande",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "742",
@@ -43848,8 +43848,8 @@
       "status_calculado": "Paga",
       "id_registro": "784_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "786",
@@ -44016,8 +44016,8 @@
       "status_calculado": "Paga",
       "id_registro": "798_Convênio/Parceria (GTV)_Vitoria De Santo Antao",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "799",
@@ -44163,8 +44163,8 @@
       "status_calculado": "Paga",
       "id_registro": "806_Convênio/Parceria (GTV)_Sao Lourenco Da Mata",
       "data_modificacao": "2026-12-07",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "807",
