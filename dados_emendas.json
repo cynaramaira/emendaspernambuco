@@ -1,7 +1,7 @@
 {
-  "ultima_execucao": "2026-12-09",
+  "ultima_execucao": "2026-12-10",
   "total_emendas": 2254,
-  "total_atualizadas_hoje": 8,
+  "total_atualizadas_hoje": 0,
   "emendas": [
     {
       "codigo_alepe": "1",
@@ -9702,8 +9702,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50081_Execução Direta_Fernando De Noronha",
       "data_modificacao": "2026-12-09",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50082",
@@ -10647,8 +10647,8 @@
       "status_calculado": "Paga",
       "id_registro": "70135_Execução Direta_Recife",
       "data_modificacao": "2026-12-09",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "706",
@@ -10689,8 +10689,8 @@
       "status_calculado": "Paga",
       "id_registro": "746_Execução Direta_Recife",
       "data_modificacao": "2026-12-09",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "757",
@@ -15036,8 +15036,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "123_Convênio/Parceria (GTV)_Escada",
       "data_modificacao": "2026-12-09",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1232",
@@ -17913,8 +17913,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "1382_Convênio/Parceria (GTV)_Olinda",
       "data_modificacao": "2026-12-09",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1383",
@@ -32319,8 +32319,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50025_Convênio/Parceria (GTV)_Camocim De Sao Felix",
       "data_modificacao": "2026-12-09",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50026",
@@ -34243,7 +34243,7 @@
       "modalidade": "Convênio/Parceria (GTV)",
       "status_resolucao_tce": "IMPEDIMENTO TÉCNICO",
       "condicao_saneamento_impedimento_tecnico": "PARLAMENTAR REALIZAR REMANEJAMENTO DA EMENDA ATRAVÉS DOS CICLOS DE REMANEJAMENTO",
-      "numero_empenho": "2026NE016923, 2026NE016960",
+      "numero_empenho": "2026NE016960, 2026NE016923",
       "qtd_empenhos": 2,
       "valor_empenhado": 200000.0,
       "valor_liquidado": 200000.0,
@@ -34818,8 +34818,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50183_Convênio/Parceria (GTV)_Surubim",
       "data_modificacao": "2026-12-09",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50184",
@@ -37183,7 +37183,7 @@
       "modalidade": "Convênio/Parceria (GTV)",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE000725, 2026NE000724",
+      "numero_empenho": "2026NE000724, 2026NE000725",
       "qtd_empenhos": 2,
       "valor_empenhado": 100000.0,
       "valor_liquidado": 100000.0,
@@ -44142,8 +44142,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "806_Convênio/Parceria (GTV)_Sao Lourenco Da Mata",
       "data_modificacao": "2026-12-09",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "807",
