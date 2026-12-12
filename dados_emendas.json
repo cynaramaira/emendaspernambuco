@@ -1,7 +1,7 @@
 {
   "ultima_execucao": "2026-12-11",
   "total_emendas": 2254,
-  "total_atualizadas_hoje": 8,
+  "total_atualizadas_hoje": 0,
   "emendas": [
     {
       "codigo_alepe": "1",
@@ -8274,8 +8274,8 @@
       "status_calculado": "Paga",
       "id_registro": "143_Execução Direta_Recife",
       "data_modificacao": "2026-12-11",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "144",
@@ -8757,8 +8757,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30135_Execução Direta_Recife",
       "data_modificacao": "2026-12-11",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30144",
@@ -13503,8 +13503,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "114_Convênio/Parceria (GTV)_Barra De Guabiraba",
       "data_modificacao": "2026-12-11",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1141",
@@ -21735,8 +21735,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30000_Convênio/Parceria (GTV)_Serra Talhada",
       "data_modificacao": "2026-12-11",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30001",
@@ -23037,8 +23037,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30090_Convênio/Parceria (GTV)_Catende",
       "data_modificacao": "2026-12-11",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30091",
@@ -34713,8 +34713,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50177_Convênio/Parceria (GTV)_Cabo De Santo Agostinho",
       "data_modificacao": "2026-12-11",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50178",
@@ -41097,8 +41097,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70053_Convênio/Parceria (GTV)_Nazare Da Mata",
       "data_modificacao": "2026-12-11",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70054",
@@ -44730,8 +44730,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "847_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-11",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "848",
