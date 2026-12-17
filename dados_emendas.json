@@ -1,7 +1,7 @@
 {
   "ultima_execucao": "2026-12-17",
   "total_emendas": 2254,
-  "total_atualizadas_hoje": 13,
+  "total_atualizadas_hoje": 0,
   "emendas": [
     {
       "codigo_alepe": "1",
@@ -15918,8 +15918,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "128_Convênio/Parceria (GTV)_Barreiros",
       "data_modificacao": "2026-12-17",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1281",
@@ -19698,8 +19698,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "195_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-17",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "196",
@@ -25683,8 +25683,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30235_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-17",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30236",
@@ -27489,8 +27489,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30343_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-17",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30344",
@@ -28518,8 +28518,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "307_Convênio/Parceria (GTV)_Taquaritinga Do Norte",
       "data_modificacao": "2026-12-17",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "308",
@@ -32256,8 +32256,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50022_Convênio/Parceria (GTV)_Quipapa",
       "data_modificacao": "2026-12-17",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50023",
@@ -33432,8 +33432,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50106_Convênio/Parceria (GTV)_Taquaritinga Do Norte",
       "data_modificacao": "2026-12-17",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50107",
@@ -33978,8 +33978,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50138_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-17",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50139",
@@ -34356,8 +34356,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50158_Convênio/Parceria (GTV)_Surubim",
       "data_modificacao": "2026-12-17",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50159",
@@ -35847,8 +35847,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50243_Convênio/Parceria (GTV)_Paulista",
       "data_modificacao": "2026-12-17",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Nova emenda registrada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50244",
@@ -37590,8 +37590,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "559_Convênio/Parceria (GTV)_Carpina",
       "data_modificacao": "2026-12-17",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "56",
@@ -40887,8 +40887,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "70042_Convênio/Parceria (GTV)_Taquaritinga Do Norte",
       "data_modificacao": "2026-12-17",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70043",
@@ -42609,8 +42609,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "702_Convênio/Parceria (GTV)_Casinhas",
       "data_modificacao": "2026-12-17",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "704",
