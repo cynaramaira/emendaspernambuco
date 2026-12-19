@@ -1,7 +1,7 @@
 {
-  "ultima_execucao": "2026-12-18",
+  "ultima_execucao": "2026-12-19",
   "total_emendas": 2254,
-  "total_atualizadas_hoje": 7,
+  "total_atualizadas_hoje": 0,
   "emendas": [
     {
       "codigo_alepe": "1",
@@ -8757,8 +8757,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30135_Execução Direta_Recife",
       "data_modificacao": "2026-12-18",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30144",
@@ -32277,8 +32277,8 @@
       "status_calculado": "Impedimento Técnico",
       "id_registro": "50023_Convênio/Parceria (GTV)_Cupira",
       "data_modificacao": "2026-12-18",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Impedimento Técnico"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50024",
@@ -33978,8 +33978,8 @@
       "status_calculado": "Paga",
       "id_registro": "50138_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-18",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50139",
@@ -34818,8 +34818,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50183_Convênio/Parceria (GTV)_Surubim",
       "data_modificacao": "2026-12-18",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50184",
@@ -35847,8 +35847,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50243_Convênio/Parceria (GTV)_Paulista",
       "data_modificacao": "2026-12-18",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50244",
@@ -36939,8 +36939,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "522_Convênio/Parceria (GTV)_Lagoa Do Itaenga",
       "data_modificacao": "2026-12-18",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "523",
@@ -40593,8 +40593,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "70025_Convênio/Parceria (GTV)_Palmeirina",
       "data_modificacao": "2026-12-18",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70026",
