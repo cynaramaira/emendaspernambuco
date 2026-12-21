@@ -1,7 +1,7 @@
 {
   "ultima_execucao": "2026-12-21",
   "total_emendas": 2254,
-  "total_atualizadas_hoje": 16,
+  "total_atualizadas_hoje": 0,
   "emendas": [
     {
       "codigo_alepe": "1",
@@ -1911,8 +1911,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "247_Transferência Especial (PIX)_Verdejante",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "248",
@@ -8379,8 +8379,8 @@
       "status_calculado": "Paga",
       "id_registro": "166_Execução Direta_Garanhuns",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "17",
@@ -8799,8 +8799,8 @@
       "status_calculado": "Paga",
       "id_registro": "30166_Execução Direta_Garanhuns",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30167",
@@ -9450,8 +9450,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "435_Execução Direta_Salgueiro",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "436",
@@ -10626,8 +10626,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70123_Execução Direta_Serra Talhada",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70135",
@@ -12117,8 +12117,8 @@
       "status_calculado": "Paga",
       "id_registro": "1046_Convênio/Parceria (GTV)_Paulista",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1047",
@@ -15939,8 +15939,8 @@
       "status_calculado": "Paga",
       "id_registro": "1281_Convênio/Parceria (GTV)_Tupanatinga",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1282",
@@ -16086,8 +16086,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "1289_Convênio/Parceria (GTV)_Arcoverde",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "129",
@@ -20979,8 +20979,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "264_Convênio/Parceria (GTV)_Caruaru",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "265",
@@ -32277,8 +32277,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50023_Convênio/Parceria (GTV)_Cupira",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50024",
@@ -33453,8 +33453,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50107_Convênio/Parceria (GTV)_Camocim De Sao Felix",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50108",
@@ -34881,8 +34881,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50188_Convênio/Parceria (GTV)_Machados",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50189",
@@ -40005,8 +40005,8 @@
       "status_calculado": "Paga",
       "id_registro": "696_Convênio/Parceria (GTV)_Bonito",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "697",
@@ -40593,8 +40593,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70025_Convênio/Parceria (GTV)_Palmeirina",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70026",
@@ -40887,8 +40887,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70042_Convênio/Parceria (GTV)_Taquaritinga Do Norte",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70043",
@@ -42609,8 +42609,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "702_Convênio/Parceria (GTV)_Casinhas",
       "data_modificacao": "2026-12-21",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "704",
