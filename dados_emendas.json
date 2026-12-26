@@ -1,7 +1,7 @@
 {
-  "ultima_execucao": "2026-12-25",
+  "ultima_execucao": "2026-12-26",
   "total_emendas": 2255,
-  "total_atualizadas_hoje": 19,
+  "total_atualizadas_hoje": 0,
   "emendas": [
     {
       "codigo_alepe": "1",
@@ -8379,8 +8379,8 @@
       "status_calculado": "Paga",
       "id_registro": "166_Execução Direta_Garanhuns",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "17",
@@ -8799,8 +8799,8 @@
       "status_calculado": "Paga",
       "id_registro": "30166_Execução Direta_Garanhuns",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30167",
@@ -14847,8 +14847,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "122_Convênio/Parceria (GTV)_Venturosa",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1220",
@@ -19089,8 +19089,8 @@
       "status_calculado": "Paga",
       "id_registro": "164_Convênio/Parceria (GTV)_Carpina",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "167",
@@ -19320,8 +19320,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "178_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "179",
@@ -19488,8 +19488,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "186_Convênio/Parceria (GTV)_Olinda",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "187",
@@ -19698,8 +19698,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "195_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "196",
@@ -19908,8 +19908,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "204_Convênio/Parceria (GTV)_Garanhuns",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "205",
@@ -19950,8 +19950,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "206_Convênio/Parceria (GTV)_Garanhuns",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "207",
@@ -20055,8 +20055,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "210_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "214",
@@ -22827,8 +22827,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "30074_Convênio/Parceria (GTV)_Carpina",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30075",
@@ -26061,8 +26061,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "30260_Convênio/Parceria (GTV)_Carpina",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30261",
@@ -27678,8 +27678,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "30355_Convênio/Parceria (GTV)_Carpina",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30357",
@@ -29295,8 +29295,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "359_Convênio/Parceria (GTV)_Sao Bento Do Una",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "36",
@@ -34860,8 +34860,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50185_Convênio/Parceria (GTV)_Carpina",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50188",
@@ -35448,8 +35448,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50219_Convênio/Parceria (GTV)_Carpina",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50220",
@@ -36477,8 +36477,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "50279_Convênio/Parceria (GTV)_Vertente Do Lerio",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50280",
@@ -40656,8 +40656,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70028_Convênio/Parceria (GTV)_Camaragibe",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Nova emenda registrada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70029",
@@ -44667,8 +44667,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "843_Convênio/Parceria (GTV)_Recife",
       "data_modificacao": "2026-12-25",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "844",
