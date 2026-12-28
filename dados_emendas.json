@@ -1,5 +1,5 @@
 {
-  "ultima_execucao": "2026-12-27",
+  "ultima_execucao": "2026-12-28",
   "total_emendas": 2255,
   "total_atualizadas_hoje": 0,
   "emendas": [
@@ -17905,7 +17905,7 @@
       "modalidade": "Convênio/Parceria (GTV)",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE000412, 2026NE000429",
+      "numero_empenho": "2026NE000429, 2026NE000412",
       "qtd_empenhos": 2,
       "valor_empenhado": 599998.0,
       "valor_liquidado": 0.0,
@@ -37582,7 +37582,7 @@
       "modalidade": "Convênio/Parceria (GTV)",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE001262, 2026NE000648",
+      "numero_empenho": "2026NE000648, 2026NE001262",
       "qtd_empenhos": 2,
       "valor_empenhado": 200000.0,
       "valor_liquidado": 200000.0,
@@ -43756,7 +43756,7 @@
       "modalidade": "Convênio/Parceria (GTV)",
       "status_resolucao_tce": "EM ANÁLISE",
       "condicao_saneamento_impedimento_tecnico": "",
-      "numero_empenho": "2026NE000195, 2026NE000155",
+      "numero_empenho": "2026NE000155, 2026NE000195",
       "qtd_empenhos": 2,
       "valor_empenhado": 399994.58,
       "valor_liquidado": 399994.58,
