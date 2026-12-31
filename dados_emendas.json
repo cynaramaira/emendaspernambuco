@@ -1,7 +1,7 @@
 {
-  "ultima_execucao": "2026-12-30",
+  "ultima_execucao": "2026-12-31",
   "total_emendas": 2255,
-  "total_atualizadas_hoje": 83,
+  "total_atualizadas_hoje": 0,
   "emendas": [
     {
       "codigo_alepe": "1",
@@ -42,8 +42,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "100_Transferência Especial (PIX)_Itaquitinga",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1011",
@@ -63,8 +63,8 @@
       "status_calculado": "Paga",
       "id_registro": "1011_Transferência Especial (PIX)_Carpina",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1012",
@@ -84,8 +84,8 @@
       "status_calculado": "Paga",
       "id_registro": "1012_Transferência Especial (PIX)_Carpina",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1018",
@@ -105,8 +105,8 @@
       "status_calculado": "Paga",
       "id_registro": "1018_Transferência Especial (PIX)_Carpina",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1019",
@@ -231,8 +231,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "1051_Transferência Especial (PIX)_Primavera",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1063",
@@ -273,8 +273,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "1064_Transferência Especial (PIX)_Goiana",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "107",
@@ -315,8 +315,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "1071_Transferência Especial (PIX)_Goiana",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1072",
@@ -462,8 +462,8 @@
       "status_calculado": "Paga",
       "id_registro": "1094_Transferência Especial (PIX)_Carpina",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1098",
@@ -525,8 +525,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "110_Transferência Especial (PIX)_Alagoinha",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1101",
@@ -672,8 +672,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "1125_Transferência Especial (PIX)_Ingazeira",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1128",
@@ -714,8 +714,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "1132_Transferência Especial (PIX)_Cabrobo",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1134",
@@ -735,8 +735,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "1134_Transferência Especial (PIX)_Calumbi",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1136",
@@ -819,8 +819,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "1148_Transferência Especial (PIX)_Moreilandia",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1159",
@@ -1029,8 +1029,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "12_Transferência Especial (PIX)_Ipubi",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1200",
@@ -1218,8 +1218,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "1268_Transferência Especial (PIX)_Paudalho",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1272",
@@ -1260,8 +1260,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "1273_Transferência Especial (PIX)_Brejao",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1280",
@@ -1491,8 +1491,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "1375_Transferência Especial (PIX)_Nazare Da Mata",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1398",
@@ -1659,8 +1659,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "1470_Transferência Especial (PIX)_Inaja",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "153",
@@ -1869,8 +1869,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "23_Transferência Especial (PIX)_Altinho",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "24",
@@ -1974,8 +1974,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "25_Transferência Especial (PIX)_Ribeirao",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "250",
@@ -1995,8 +1995,8 @@
       "status_calculado": "Paga",
       "id_registro": "250_Transferência Especial (PIX)_Cedro",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "251",
@@ -2058,8 +2058,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "26_Transferência Especial (PIX)_Cupira",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "268",
@@ -2079,8 +2079,8 @@
       "status_calculado": "Paga",
       "id_registro": "268_Transferência Especial (PIX)_Santa Terezinha",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "269",
@@ -2184,8 +2184,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30020_Transferência Especial (PIX)_Jaqueira",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30028",
@@ -2247,8 +2247,8 @@
       "status_calculado": "Paga",
       "id_registro": "30035_Transferência Especial (PIX)_Exu",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30038",
@@ -2331,8 +2331,8 @@
       "status_calculado": "Paga",
       "id_registro": "30049_Transferência Especial (PIX)_Carpina",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30051",
@@ -2352,8 +2352,8 @@
       "status_calculado": "Paga",
       "id_registro": "30051_Transferência Especial (PIX)_Carpina",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30052",
@@ -2373,8 +2373,8 @@
       "status_calculado": "Paga",
       "id_registro": "30052_Transferência Especial (PIX)_Carpina",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30058",
@@ -2583,8 +2583,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30104_Transferência Especial (PIX)_Afogados Da Ingazeira",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30106",
@@ -3150,8 +3150,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30354_Transferência Especial (PIX)_Paudalho",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30359",
@@ -3234,8 +3234,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30367_Transferência Especial (PIX)_Iguaraci",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30368",
@@ -3276,8 +3276,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30373_Transferência Especial (PIX)_Lagoa Grande",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30380",
@@ -3318,8 +3318,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30382_Transferência Especial (PIX)_Floresta",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30386",
@@ -3486,8 +3486,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30408_Transferência Especial (PIX)_Timbauba",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30409",
@@ -3507,8 +3507,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30409_Transferência Especial (PIX)_Sirinhaem",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "305",
@@ -3570,8 +3570,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "317_Transferência Especial (PIX)_Palmares",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "324",
@@ -3612,8 +3612,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "325_Transferência Especial (PIX)_Floresta",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "328",
@@ -3822,8 +3822,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "43_Transferência Especial (PIX)_Sanharo",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "45",
@@ -3906,8 +3906,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "48_Transferência Especial (PIX)_Vicencia",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "485",
@@ -4032,8 +4032,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "495_Transferência Especial (PIX)_Sao Vicente Ferrer",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50",
@@ -4074,8 +4074,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50000_Transferência Especial (PIX)_Santa Maria Da Boa Vista",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50002",
@@ -4116,8 +4116,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50005_Transferência Especial (PIX)_Carnaiba",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50006",
@@ -4137,8 +4137,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50006_Transferência Especial (PIX)_Carnaiba",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50016",
@@ -4179,8 +4179,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50017_Transferência Especial (PIX)_Sertania",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50018",
@@ -4326,8 +4326,8 @@
       "status_calculado": "Paga",
       "id_registro": "50043_Transferência Especial (PIX)_Carpina",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50047",
@@ -4368,8 +4368,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50058_Transferência Especial (PIX)_Sao Jose Do Belmonte",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50071",
@@ -4473,8 +4473,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50090_Transferência Especial (PIX)_Paulista",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50091",
@@ -4536,8 +4536,8 @@
       "status_calculado": "Paga",
       "id_registro": "50093_Transferência Especial (PIX)_Carpina",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50094",
@@ -4557,8 +4557,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50094_Transferência Especial (PIX)_Gloria Do Goita",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50095",
@@ -4830,8 +4830,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50222_Transferência Especial (PIX)_Buique",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50228",
@@ -4893,8 +4893,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50231_Transferência Especial (PIX)_Aguas Belas",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50242",
@@ -4914,8 +4914,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50242_Transferência Especial (PIX)_Goiana",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50247",
@@ -4977,8 +4977,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50262_Transferência Especial (PIX)_Cha Grande",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50266",
@@ -5040,8 +5040,8 @@
       "status_calculado": "Paga",
       "id_registro": "53_Transferência Especial (PIX)_Gravata",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "532",
@@ -5061,8 +5061,8 @@
       "status_calculado": "Paga",
       "id_registro": "532_Transferência Especial (PIX)_Carpina",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "54",
@@ -5271,8 +5271,8 @@
       "status_calculado": "Paga",
       "id_registro": "584_Transferência Especial (PIX)_Goiana",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "587",
@@ -5418,8 +5418,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "655_Transferência Especial (PIX)_Caruaru",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "658",
@@ -5565,8 +5565,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70010_Transferência Especial (PIX)_Jatoba",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70014",
@@ -5607,8 +5607,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70019_Transferência Especial (PIX)_Itaiba",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70058",
@@ -5628,8 +5628,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70058_Transferência Especial (PIX)_Floresta",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70059",
@@ -5712,8 +5712,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70065_Transferência Especial (PIX)_Palmares",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70067",
@@ -5796,8 +5796,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70078_Transferência Especial (PIX)_Agua Preta",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70079",
@@ -5817,8 +5817,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70079_Transferência Especial (PIX)_Palmares",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70081",
@@ -5838,8 +5838,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70081_Transferência Especial (PIX)_Carpina",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70100",
@@ -5859,8 +5859,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70100_Transferência Especial (PIX)_Dormentes",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "70118",
@@ -5901,8 +5901,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "70119_Transferência Especial (PIX)_Belo Jardim",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "703",
@@ -5943,8 +5943,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "72_Transferência Especial (PIX)_Tracunhaem",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "726",
@@ -5985,8 +5985,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "727_Transferência Especial (PIX)_Lagoa Do Itaenga",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "728",
@@ -6237,8 +6237,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "758_Transferência Especial (PIX)_Sao Jose Do Egito",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "759",
@@ -6552,8 +6552,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "819_Transferência Especial (PIX)_Buique",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "82",
@@ -6636,8 +6636,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "825_Transferência Especial (PIX)_Machados",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "826",
@@ -6657,8 +6657,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "826_Transferência Especial (PIX)_Ibirajuba",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "828",
@@ -6741,8 +6741,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "832_Transferência Especial (PIX)_Gravata",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "833",
@@ -7329,8 +7329,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "95_Transferência Especial (PIX)_Nazare Da Mata",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "972",
@@ -7392,8 +7392,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "976_Transferência Especial (PIX)_Buenos Aires",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "987",
@@ -7413,8 +7413,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "987_Transferência Especial (PIX)_Tracunhaem",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "99",
@@ -8379,8 +8379,8 @@
       "status_calculado": "Paga",
       "id_registro": "166_Execução Direta_Garanhuns",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Paga"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "17",
@@ -8757,8 +8757,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "30135_Execução Direta_Recife",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30144",
@@ -17913,8 +17913,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "1382_Convênio/Parceria (GTV)_Olinda",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "1383",
@@ -28056,8 +28056,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "30384_Convênio/Parceria (GTV)_Santa Cruz",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "30385",
@@ -36141,8 +36141,8 @@
       "status_calculado": "Liquidada (Aguardando Pagamento)",
       "id_registro": "50260_Convênio/Parceria (GTV)_Olinda",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Liquidada (Aguardando Pagamento)"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "50261",
@@ -44709,8 +44709,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "845_Convênio/Parceria (GTV)_Buique",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "846",
@@ -45150,8 +45150,8 @@
       "status_calculado": "Empenhada",
       "id_registro": "87_Convênio/Parceria (GTV)_Paudalho",
       "data_modificacao": "2026-12-30",
-      "teve_modificacao_hoje": true,
-      "detalhe_mudanca": "Novo status: Empenhada"
+      "teve_modificacao_hoje": false,
+      "detalhe_mudanca": ""
     },
     {
       "codigo_alepe": "870",
